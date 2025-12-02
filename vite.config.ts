@@ -18,6 +18,11 @@ const config = defineConfig({
     tanstackStart(),
     viteReact(),
   ],
+  define: {
+    __COMMIT_SHA__: JSON.stringify(process.env.WORKERS_CI_COMMIT_SHA || 'local'),
+    __BRANCH__: JSON.stringify(process.env.WORKERS_CI_BRANCH || 'unknown'),
+    __BUILD_TIME__: JSON.stringify(new Date().toISOString()),
+  },
 })
 
 export default config

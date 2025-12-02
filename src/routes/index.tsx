@@ -77,19 +77,28 @@ function App() {
             safety.
           </p>
           <div className="flex flex-col items-center gap-4">
-            <a
-              href="https://tanstack.com/start"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-8 py-3 bg-cyan-500 hover:bg-cyan-600 text-white font-semibold rounded-lg transition-colors shadow-lg shadow-cyan-500/50"
-            >
-              Documentation
-            </a>
+            <div className="flex gap-4">
+              <a
+                href="https://tanstack.com/start"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-8 py-3 bg-cyan-500 hover:bg-cyan-600 text-white font-semibold rounded-lg transition-colors shadow-lg shadow-cyan-500/50"
+              >
+                Documentation
+              </a>
+              <a
+                href="/build-info"
+                className="px-8 py-3 bg-purple-500 hover:bg-purple-600 text-white font-semibold rounded-lg transition-colors shadow-lg shadow-purple-500/50"
+              >
+                Build Info Demo
+              </a>
+            </div>
             <p className="text-gray-400 text-sm mt-2">
-              Begin your TanStack Start journey by editing{' '}
-              <code className="px-2 py-1 bg-slate-700 rounded text-cyan-400">
-                /src/routes/index.tsx
-              </code>
+              Check out the{' '}
+              <a href="/build-info" className="text-cyan-400 hover:underline">
+                Build Info Demo
+              </a>{' '}
+              to see Cloudflare CI environment variables in action
             </p>
           </div>
         </div>
